@@ -1,0 +1,38 @@
+const APP = 'app-0876fc9e56';
+const FILES = ["assets/asahidake-BDWn1dAu.css","assets/asahidake-DHVwt27L.js","assets/inter-latin-ext-opsz-normal-DpK-iCPk.woff2","assets/inter-latin-opsz-normal-BwkfbSeq.woff2","assets/maplibre-gl-worker-BZdkatZW.mjs","assets/terrain.worker-tLeVFe9p.js","fonts/Noto%20Sans%20Regular/0-255.pbf","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","terrain/dem/10/917/372.webp","terrain/dem/10/917/373.webp","terrain/dem/10/917/374.webp","terrain/dem/10/918/372.webp","terrain/dem/10/918/373.webp","terrain/dem/10/918/374.webp","terrain/dem/10/919/372.webp","terrain/dem/10/919/373.webp","terrain/dem/10/919/374.webp","terrain/dem/11/1835/746.webp","terrain/dem/11/1835/747.webp","terrain/dem/11/1835/748.webp","terrain/dem/11/1836/746.webp","terrain/dem/11/1836/747.webp","terrain/dem/11/1836/748.webp","terrain/dem/11/1837/746.webp","terrain/dem/11/1837/747.webp","terrain/dem/11/1837/748.webp","terrain/dem/12/3671/1492.webp","terrain/dem/12/3671/1493.webp","terrain/dem/12/3671/1494.webp","terrain/dem/12/3671/1495.webp","terrain/dem/12/3671/1496.webp","terrain/dem/12/3672/1492.webp","terrain/dem/12/3672/1493.webp","terrain/dem/12/3672/1494.webp","terrain/dem/12/3672/1495.webp","terrain/dem/12/3672/1496.webp","terrain/dem/12/3673/1492.webp","terrain/dem/12/3673/1493.webp","terrain/dem/12/3673/1494.webp","terrain/dem/12/3673/1495.webp","terrain/dem/12/3673/1496.webp","terrain/dem/12/3674/1492.webp","terrain/dem/12/3674/1493.webp","terrain/dem/12/3674/1494.webp","terrain/dem/12/3674/1495.webp","terrain/dem/12/3674/1496.webp","terrain/dem/12/3675/1492.webp","terrain/dem/12/3675/1493.webp","terrain/dem/12/3675/1494.webp","terrain/dem/12/3675/1495.webp","terrain/dem/12/3675/1496.webp","terrain/dem/13/7344/2987.webp","terrain/dem/13/7344/2988.webp","terrain/dem/13/7344/2989.webp","terrain/dem/13/7344/2990.webp","terrain/dem/13/7344/2991.webp","terrain/dem/13/7345/2987.webp","terrain/dem/13/7345/2988.webp","terrain/dem/13/7345/2989.webp","terrain/dem/13/7345/2990.webp","terrain/dem/13/7345/2991.webp","terrain/dem/13/7346/2987.webp","terrain/dem/13/7346/2988.webp","terrain/dem/13/7346/2989.webp","terrain/dem/13/7346/2990.webp","terrain/dem/13/7346/2991.webp","terrain/dem/13/7347/2987.webp","terrain/dem/13/7347/2988.webp","terrain/dem/13/7347/2989.webp","terrain/dem/13/7347/2990.webp","terrain/dem/13/7347/2991.webp","terrain/dem/13/7348/2987.webp","terrain/dem/13/7348/2988.webp","terrain/dem/13/7348/2989.webp","terrain/dem/13/7348/2990.webp","terrain/dem/13/7348/2991.webp","terrain/dem/14/14688/5975.webp","terrain/dem/14/14688/5976.webp","terrain/dem/14/14688/5977.webp","terrain/dem/14/14688/5978.webp","terrain/dem/14/14688/5979.webp","terrain/dem/14/14688/5980.webp","terrain/dem/14/14688/5981.webp","terrain/dem/14/14688/5982.webp","terrain/dem/14/14688/5983.webp","terrain/dem/14/14689/5975.webp","terrain/dem/14/14689/5976.webp","terrain/dem/14/14689/5977.webp","terrain/dem/14/14689/5978.webp","terrain/dem/14/14689/5979.webp","terrain/dem/14/14689/5980.webp","terrain/dem/14/14689/5981.webp","terrain/dem/14/14689/5982.webp","terrain/dem/14/14689/5983.webp","terrain/dem/14/14690/5975.webp","terrain/dem/14/14690/5976.webp","terrain/dem/14/14690/5977.webp","terrain/dem/14/14690/5978.webp","terrain/dem/14/14690/5979.webp","terrain/dem/14/14690/5980.webp","terrain/dem/14/14690/5981.webp","terrain/dem/14/14690/5982.webp","terrain/dem/14/14690/5983.webp","terrain/dem/14/14691/5975.webp","terrain/dem/14/14691/5976.webp","terrain/dem/14/14691/5977.webp","terrain/dem/14/14691/5978.webp","terrain/dem/14/14691/5979.webp","terrain/dem/14/14691/5980.webp","terrain/dem/14/14691/5981.webp","terrain/dem/14/14691/5982.webp","terrain/dem/14/14691/5983.webp","terrain/dem/14/14692/5975.webp","terrain/dem/14/14692/5976.webp","terrain/dem/14/14692/5977.webp","terrain/dem/14/14692/5978.webp","terrain/dem/14/14692/5979.webp","terrain/dem/14/14692/5980.webp","terrain/dem/14/14692/5981.webp","terrain/dem/14/14692/5982.webp","terrain/dem/14/14692/5983.webp","terrain/dem/14/14693/5975.webp","terrain/dem/14/14693/5976.webp","terrain/dem/14/14693/5977.webp","terrain/dem/14/14693/5978.webp","terrain/dem/14/14693/5979.webp","terrain/dem/14/14693/5980.webp","terrain/dem/14/14693/5981.webp","terrain/dem/14/14693/5982.webp","terrain/dem/14/14693/5983.webp","terrain/dem/14/14694/5975.webp","terrain/dem/14/14694/5976.webp","terrain/dem/14/14694/5977.webp","terrain/dem/14/14694/5978.webp","terrain/dem/14/14694/5979.webp","terrain/dem/14/14694/5980.webp","terrain/dem/14/14694/5981.webp","terrain/dem/14/14694/5982.webp","terrain/dem/14/14694/5983.webp","terrain/dem/14/14695/5975.webp","terrain/dem/14/14695/5976.webp","terrain/dem/14/14695/5977.webp","terrain/dem/14/14695/5978.webp","terrain/dem/14/14695/5979.webp","terrain/dem/14/14695/5980.webp","terrain/dem/14/14695/5981.webp","terrain/dem/14/14695/5982.webp","terrain/dem/14/14695/5983.webp","terrain/dem/14/14696/5975.webp","terrain/dem/14/14696/5976.webp","terrain/dem/14/14696/5977.webp","terrain/dem/14/14696/5978.webp","terrain/dem/14/14696/5979.webp","terrain/dem/14/14696/5980.webp","terrain/dem/14/14696/5981.webp","terrain/dem/14/14696/5982.webp","terrain/dem/14/14696/5983.webp","terrain/dem/7/113/46.webp","terrain/dem/7/113/47.webp","terrain/dem/7/114/45.webp","terrain/dem/7/114/46.webp","terrain/dem/7/114/47.webp","terrain/dem/7/115/46.webp","terrain/dem/7/115/47.webp","terrain/dem/8/228/92.webp","terrain/dem/8/228/93.webp","terrain/dem/8/228/94.webp","terrain/dem/8/229/92.webp","terrain/dem/8/229/93.webp","terrain/dem/8/229/94.webp","terrain/dem/8/230/92.webp","terrain/dem/8/230/93.webp","terrain/dem/8/230/94.webp","terrain/dem/9/458/185.webp","terrain/dem/9/458/186.webp","terrain/dem/9/458/187.webp","terrain/dem/9/459/185.webp","terrain/dem/9/459/186.webp","terrain/dem/9/459/187.webp","terrain/dem/9/460/185.webp","terrain/dem/9/460/186.webp","terrain/dem/9/460/187.webp","terrain/index.json","terrain/spots/asahidake/spots.json"];
+self.addEventListener('install', (e) => e.waitUntil(save()));
+async function save() {
+  const cache = await caches.open(APP); // files already there stay, so a broken download goes on
+  const tell = async (n) => { for (const c of await clients.matchAll({ includeUncontrolled: true })) c.postMessage({ saved: n / FILES.length }); };
+  let done = 0, missing = 0;
+  const next = FILES.values();
+  await Promise.all(Array.from({ length: 6 }, async () => {
+    for (const f of next) {
+      try {
+        if (!(await cache.match(f))) await cache.add(new Request(f, { cache: 'reload' }));
+      } catch { missing++; }
+      if (++done % 10 === 0) tell(done);
+    }
+  }));
+  if (missing) throw new Error(missing + ' files missing');
+  await self.skipWaiting();
+}
+self.addEventListener('activate', (e) => e.waitUntil((async () => {
+  for (const k of await caches.keys()) if (k.startsWith('app-') && k !== APP) await caches.delete(k);
+  await clients.claim();
+})()));
+self.addEventListener('fetch', (e) => {
+  const url = new URL(e.request.url);
+  if (e.request.method !== 'GET') return;
+  if (url.origin === location.origin) {
+    if (!url.pathname.startsWith(new URL('./', location.href).pathname)) return;
+    e.respondWith(caches.open(APP).then(async (c) => (await c.match(e.request.mode === 'navigate' ? 'index.html' : e.request, { ignoreSearch: true })) ?? fetch(e.request)));
+  } else if (url.hostname === 'cyberjapandata.gsi.go.jp')
+    e.respondWith(caches.open('gsi').then(async (c) => {
+      const hit = await c.match(e.request.url);
+      if (hit) return hit;
+      const res = await fetch(e.request);
+      if (res.ok) e.waitUntil(c.put(e.request.url, res.clone()));
+      return res;
+    }));
+});

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="de" data-design="apple">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Asahidake</title>
+    <link rel="icon" href="data:," />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#f4f7fa" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Asahidake" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <script type="module" crossorigin src="./assets/asahidake-DHVwt27L.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/asahidake-BDWn1dAu.css">
+  </head>
+  <body>
+    <div id="map"></div>
+    <img id="ghost" alt="" hidden />
+
+    <section class="panel intro" id="intro">
+      <h1>Asahidake, 25. Dezember</h1>
+      <p>Tippe auf einen Felsen oder irgendwo auf die Karte: Du siehst den Weg von der Bergstation und zurück zur Piste.</p>
+      <ul class="key">
+        <li><i class="k-rock"></i>Dunkle Felsen aus deinen Fotos, auf etwa 50 m genau</li>
+        <li class="desk"><i class="k-view"></i>Blickrichtung</li>
+        <li><i class="k-course"></i>Pisten A bis D</li>
+        <li class="desk"><i class="k-old"></i>Frühere Vermutungen</li>
+      </ul>
+    </section>
+
+    <div class="panel seg" id="base" role="group" aria-label="Kartenbild">
+      <button type="button" data-base="snow" aria-pressed="true">Schnee</button>
+      <button type="button" data-base="topo" aria-pressed="false">Karte</button>
+      <button type="button" data-base="photo" aria-pressed="false">Luftbild</button>
+    </div>
+
+    <section class="panel terrain" id="terrain" aria-label="Gelände">
+      <div class="tabs" id="over" role="group" aria-label="Gelände einfärben">
+        <button type="button" data-over="back" aria-pressed="true">Rückweg</button>
+        <button type="button" data-over="out" aria-pressed="false">Hinweg</button>
+        <button type="button" data-over="slope" aria-pressed="false">Neigung</button>
+        <button type="button" data-over="none" aria-pressed="false">Aus</button>
+      </div>
+      <p id="over-status" role="status" hidden></p>
+      <details id="over-more" open>
+      <summary>Legende und Schnee</summary>
+      <p id="over-note"></p>
+      <ul class="key" id="over-key"></ul>
+      <div class="row">
+        <span id="snowkind-label">Schieben unter</span>
+        <div class="tabs small" id="snowkind" role="group" aria-labelledby="snowkind-label">
+          <button type="button" data-glide="10" aria-pressed="false">10°</button>
+          <button type="button" data-glide="15" aria-pressed="true">15°</button>
+        </div>
+      </div>
+      <label class="row"><span>Höhenlinien, alle 10 m</span><input type="checkbox" class="switch" id="lines" role="switch" checked /></label>
+      </details>
+    </section>
+
+    <section class="panel sheet" id="route" hidden aria-live="polite">
+      <button type="button" class="close plain" id="route-close" aria-label="Schließen">
+        <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+      </button>
+      <h2 id="route-title"></h2>
+      <p id="route-text"></p>
+      <table id="route-table" hidden>
+        <thead><tr><td></td><th scope="col"><i class="k-out"></i>Hin</th><th scope="col"><i class="k-back"></i>Zurück</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <p class="fine">Gestrichelt: schieben oder steigen. Gerechnet ohne Felle, aus dem Höhenmodell. Bäche, Wald und kleine Felsen fehlen darin.</p>
+    </section>
+
+    <section class="panel sheet" id="sheet" hidden aria-live="polite">
+      <button type="button" class="close" id="close" aria-label="Schließen">
+        <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+      </button>
+      <div id="media"></div>
+      <h2 id="sheet-title"></h2>
+      <p id="sheet-text"></p>
+      <button type="button" class="primary" id="stand">Von hier schauen</button>
+    </section>
+
+    <div class="panel blend" id="blend" hidden>
+      <label for="mix">Gelände</label>
+      <input id="mix" type="range" min="0" max="100" value="50" aria-label="Foto über dem Gelände einblenden" />
+      <span>Foto</span>
+      <button type="button" id="leave">Zurück zur Karte</button>
+    </div>
+
+    <section class="panel gps" id="gps" aria-label="Mein Standort" hidden>
+      <p id="gps-text" role="status">Tippe auf „Rückweg von hier“, dann zeigt die Karte den Weg von deinem Standort zur Piste.</p>
+      <div>
+        <button type="button" class="second" id="locate">Mein Standort</button>
+        <button type="button" class="primary" id="home">Rückweg von hier</button>
+      </div>
+      <p class="fine" id="offline" role="status"></p>
+    </section>
+
+    <nav class="panel strip" id="strip" aria-label="Fotos"></nav>
+    <footer id="credits"></footer>
+  </body>
+</html>
