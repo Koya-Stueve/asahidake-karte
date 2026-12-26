@@ -12,8 +12,8 @@
     <meta name="apple-mobile-web-app-title" content="Asahidake" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./icon-180.png" />
-    <script type="module" crossorigin src="./assets/asahidake-CcwfzET2.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/asahidake-7mWGgCW0.css">
+    <script type="module" crossorigin src="./assets/asahidake-CWSMCh6N.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/asahidake-BlZsf16I.css">
   </head>
   <body>
     <div id="map"></div>
@@ -64,6 +64,14 @@
         <label class="load">GPX-Datei laden<input type="file" id="gpx" /></label>
         <p id="tracks-note" role="alert" hidden></p>
       </section>
+      <section id="photobox" hidden>
+        <h2>Meine Fotos</h2>
+        <p id="photos-text"></p>
+        <label class="row" id="photos-row"><span>Auf der Karte zeigen</span><input type="checkbox" class="switch" id="photos-on" role="switch" checked /></label>
+        <label class="load"><span id="photo-load">Fotos laden</span><input type="file" id="photo-files" multiple /></label>
+        <p id="photos-note" role="alert" hidden></p>
+        <button type="button" class="plain-del" id="photos-clear">Alle Fotos löschen</button>
+      </section>
     </section>
 
     <section class="panel sheet" id="rec" hidden aria-label="Aufnahme">
@@ -106,8 +114,25 @@
       <div id="media"></div>
       <h2 id="sheet-title"></h2>
       <p id="sheet-text"></p>
-      <button type="button" class="primary" id="stand">Von hier schauen</button>
+      <div class="acts">
+        <button type="button" class="primary" id="stand">Von hier schauen</button>
+        <button type="button" class="primary" id="go" hidden>Weg dorthin</button>
+      </div>
     </section>
+    <section class="panel sheet" id="place" hidden aria-live="polite">
+      <h2 id="place-title"></h2>
+      <p id="place-text"></p>
+      <div class="pair">
+        <button type="button" class="second" id="place-no">Abbrechen</button>
+        <button type="button" class="primary" id="place-yes">Hier ablegen</button>
+      </div>
+    </section>
+    <div id="cross" hidden><svg viewBox="0 0 44 44" width="44" height="44" aria-hidden="true"><path d="M22 2v40M2 22h40" stroke="#fff" stroke-width="5" /><path d="M22 3v38M3 22h38" stroke="#0071e3" stroke-width="2" /></svg></div>
+    <div id="big" role="dialog" aria-label="Foto groß" hidden>
+      <div id="big-pan"><img id="big-img" alt="" /></div>
+      <button type="button" id="big-del">Foto löschen</button>
+      <button type="button" id="big-close">Schließen</button>
+    </div>
 
     <div class="panel blend" id="blend" hidden>
       <label for="mix">Gelände</label>
