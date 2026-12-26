@@ -12,8 +12,8 @@
     <meta name="apple-mobile-web-app-title" content="Asahidake" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./icon-180.png" />
-    <script type="module" crossorigin src="./assets/asahidake-DHVwt27L.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/asahidake-BDWn1dAu.css">
+    <script type="module" crossorigin src="./assets/asahidake-D61TxG01.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/asahidake-CizViXMO.css">
   </head>
   <body>
     <div id="map"></div>
@@ -65,11 +65,14 @@
       </button>
       <h2 id="route-title"></h2>
       <p id="route-text"></p>
+      <details id="route-more" open>
+      <summary>Einzelheiten</summary>
       <table id="route-table" hidden>
         <thead><tr><td></td><th scope="col"><i class="k-out"></i>Hin</th><th scope="col"><i class="k-back"></i>Zurück</th></tr></thead>
         <tbody></tbody>
       </table>
       <p class="fine">Gestrichelt: schieben oder steigen. Gerechnet ohne Felle, aus dem Höhenmodell. Bäche, Wald und kleine Felsen fehlen darin.</p>
+      </details>
     </section>
 
     <section class="panel sheet" id="sheet" hidden aria-live="polite">
@@ -89,13 +92,18 @@
       <button type="button" id="leave">Zurück zur Karte</button>
     </div>
 
-    <section class="panel gps" id="gps" aria-label="Mein Standort" hidden>
-      <p id="gps-text" role="status">Tippe auf „Rückweg von hier“, dann zeigt die Karte den Weg von deinem Standort zur Piste.</p>
+    <button type="button" class="panel round" id="menu" aria-label="Ebenen und Legende" aria-expanded="false" aria-controls="terrain" hidden>
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 4 3.5 8.7 12 13.4l8.5-4.7L12 4Z" /><path d="m3.5 13.2 8.5 4.7 8.5-4.7" /></svg>
+    </button>
+    <section class="gps" id="gps" aria-label="Mein Standort" hidden>
+      <p id="offline" role="status"></p>
+      <p id="gps-text" role="status"></p>
       <div>
-        <button type="button" class="second" id="locate">Mein Standort</button>
         <button type="button" class="primary" id="home">Rückweg von hier</button>
+        <button type="button" class="panel round" id="locate" aria-label="Mein Standort">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20.5 3.5 3.8 10.6l7.2 2.4 2.4 7.2 7.1-16.7Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></svg>
+        </button>
       </div>
-      <p class="fine" id="offline" role="status"></p>
     </section>
 
     <nav class="panel strip" id="strip" aria-label="Fotos"></nav>
