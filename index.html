@@ -12,8 +12,8 @@
     <meta name="apple-mobile-web-app-title" content="Asahidake" />
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="apple-touch-icon" href="./icon-180.png" />
-    <script type="module" crossorigin src="./assets/asahidake-D61TxG01.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/asahidake-CizViXMO.css">
+    <script type="module" crossorigin src="./assets/asahidake-CcwfzET2.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/asahidake-7mWGgCW0.css">
   </head>
   <body>
     <div id="map"></div>
@@ -57,7 +57,31 @@
       </div>
       <label class="row"><span>Höhenlinien, alle 10 m</span><input type="checkbox" class="switch" id="lines" role="switch" checked /></label>
       </details>
+      <section id="tracks" hidden>
+        <h2>Meine Strecken</h2>
+        <p id="tracks-none"></p>
+        <ul id="track-list"></ul>
+        <label class="load">GPX-Datei laden<input type="file" id="gpx" /></label>
+        <p id="tracks-note" role="alert" hidden></p>
+      </section>
     </section>
+
+    <section class="panel sheet" id="rec" hidden aria-label="Aufnahme">
+      <button type="button" class="close plain" id="rec-close" aria-label="Schließen">
+        <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+      </button>
+      <h2 id="rec-title"></h2>
+      <p id="rec-info"></p>
+      <div class="pair">
+        <button type="button" class="second" id="rec-stop">Beenden</button>
+        <button type="button" class="primary" id="rec-pocket">Taschenmodus</button>
+      </div>
+    </section>
+    <div id="pocket" hidden>
+      <p>Aufnahme läuft</p>
+      <p id="pocket-text"></p>
+      <button type="button" id="pocket-open">Lange drücken zum Öffnen</button>
+    </div>
 
     <section class="panel sheet" id="route" hidden aria-live="polite">
       <button type="button" class="close plain" id="route-close" aria-label="Schließen">
@@ -97,9 +121,11 @@
     </button>
     <section class="gps" id="gps" aria-label="Mein Standort" hidden>
       <p id="offline" role="status"></p>
+      <p id="rec-text"></p>
       <p id="gps-text" role="status"></p>
       <div>
         <button type="button" class="primary" id="home">Rückweg von hier</button>
+        <button type="button" class="panel round" id="record" aria-label="Strecke aufnehmen" hidden><i></i></button>
         <button type="button" class="panel round" id="locate" aria-label="Mein Standort">
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20.5 3.5 3.8 10.6l7.2 2.4 2.4 7.2 7.1-16.7Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" /></svg>
         </button>
